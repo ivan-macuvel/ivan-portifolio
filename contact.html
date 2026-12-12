@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-MZ">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Entre em contacto com Ivan Macuvel." />
+    <title>Contacto | Ivan Macuvel</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+     
+        <div class="container nav-wrap">
+        <a class="brand" href="index.html">Ivan<span>.</span></a>
+        <nav class="nav nav-static">
+          <a href="index.html#sobre">Sobre</a
+          ><a href="index.html#skills">Skills</a
+          ><a href="index.html#projetos">Projetos</a
+          ><a class="nav-cta" href="contact.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+    <main class="contact-page">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">CONTACTO</p>
+          <h1>Vamos transformar uma ideia em algo concreto.</h1>
+          <p class="lead">
+            Se pretende discutir um projeto, colaboração ou oportunidade, pode
+            enviar-me uma mensagem. O formulário abre o seu cliente de email
+            para que a mensagem seja enviada diretamente.
+          </p>
+          <div class="contact-details">
+            <a href="mailto:macuvel13@gmail.com">macuvel13@gmail.com</a
+            ><a href="https://wa.me/258876330303" target="_blank" rel="noopener"
+              >+258 87 633 0303 · WhatsApp</a
+            >
+          </div>
+        </div>
+        <form id="contact-form">
+          <label for="name">Nome</label
+          ><input
+            id="name"
+            name="name"
+            required
+            placeholder="O seu nome"
+          /><label for="email">Email</label
+          ><input
+            id="email"
+            name="email"
+            type="email"
+            required
+            placeholder="seuemail@exemplo.com"
+          /><label for="message">Mensagem</label
+          ><textarea
+            id="message"
+            name="message"
+            rows="7"
+            required
+            placeholder="Escreva a sua mensagem..."
+          ></textarea
+          ><button class="button button-dark" type="submit">
+            Enviar mensagem →
+          </button>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container copyright">
+        © 2026 Ivan Macuvel · <a href="index.html">Voltar ao portfólio</a>
+      </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
